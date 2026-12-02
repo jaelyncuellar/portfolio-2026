@@ -5,7 +5,7 @@ export const profile = {
   initials: "JC",
   title: "Software Engineer - Backend & Robotics Perception",
   tagline:
-    "From scalable systems to intelligent machines, I build what's next.",
+    "Scalable systems to intelligent machines, I build what's next.",
   email: "jluvcuellar@gmail.com",
   location: "New York, NY",
   availability: "Open to remote · NYC · East Coast · DC",

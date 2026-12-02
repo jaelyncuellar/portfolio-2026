@@ -117,7 +117,7 @@ export default function Hero() {
                 className="sticker absolute -bottom-3 -left-4"
                 style={{ background: "#0b0f1a", color: "#2dd4bf", transform: "rotate(-4deg)" }}
               >
-                ✦ engineering the extraordinary
+                ✦ engineering for a greater future
               </span>
             </div>
           </motion.div>

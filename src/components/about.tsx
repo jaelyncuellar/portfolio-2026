@@ -23,10 +23,11 @@ export default function About() {
           className="mb-10 max-w-2xl"
           title={
             <>
-              Engineer, end to end -{" "}
-              <span className="italic text-[rgb(var(--accent-hover))]">
+              Engineer, end to end 
+              {/* -{" "} */}
+              {/* <span className="italic text-[rgb(var(--accent-hover))]">
                 robots included.
-              </span>
+              </span> */}
             </>
           }
         />
@@ -43,7 +44,7 @@ export default function About() {
                   className="w-28 h-28 rounded-full object-cover border-2 border-[rgb(var(--accent)/0.5)] shadow-[0_12px_36px_-10px_rgba(233,63,216,0.45)] rotate-[-2deg]"
                 />
                 <p className="text-[0.8rem] font-semibold tracking-wide text-[rgb(var(--accent2))] whitespace-nowrap">
-                  ✦ engineering the extraordinary
+                  ✦ I build what's next
                 </p>
               </div>
               <p className="text-lg leading-relaxed">{profile.summary}</p>
