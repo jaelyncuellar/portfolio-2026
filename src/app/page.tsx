@@ -13,7 +13,7 @@ import Reveal from "@/components/reveal";
 export default function Home() {
   return (
     <main className="bg-[rgb(var(--background))] text-[rgb(var(--foreground))]">
-      <Navbar tone="dark" />
+      <Navbar tone="light" />
       <Hero />
       <Reveal>
         <About />

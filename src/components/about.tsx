@@ -24,7 +24,7 @@ export default function About() {
           title={
             <>
               Engineer, end to end -{" "}
-              <span className="italic text-[rgb(var(--accent-hover))]">
+              <span className="font-serif-d italic font-medium text-[rgb(var(--accent-hover))]">
                 products people use.
               </span>
             </>
@@ -40,10 +40,11 @@ export default function About() {
                   alt="Portrait of Jaelyn Cuellar"
                   width={160}
                   height={160}
-                  className="w-28 h-28 rounded-full object-cover border-2 border-[rgb(var(--accent)/0.5)] shadow-[0_12px_36px_-10px_rgba(233,63,216,0.45)] rotate-[-2deg]"
+                  className="w-28 h-28 rounded-full object-cover"
                 />
-                <p className="text-[0.8rem] font-semibold tracking-wide text-[rgb(var(--accent2))] whitespace-nowrap">
-                  ✦ engineering the extraordinary
+                <p className="mono-label whitespace-nowrap">
+                  <span className="text-[rgb(var(--accent))]">✦</span>{" "}
+                  engineering the extraordinary
                 </p>
               </div>
               <p className="text-lg leading-relaxed">{profile.summary}</p>

@@ -16,7 +16,7 @@ export default function Contact() {
               <>
                 Have a role in mind?
                 <br />
-                <span className="italic text-[rgb(var(--accent-hover))]">
+                <span className="font-serif-d italic font-medium text-[rgb(var(--accent-hover))]">
                   Let&apos;s talk.
                 </span>
               </>

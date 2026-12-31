@@ -44,19 +44,17 @@ export default function Navbar({ tone = "light" }: { tone?: "dark" | "light" }) 
       <div className="container flex justify-between items-center h-[72px]">
         <Link
           href="/"
-          className={`text-[1.15rem] font-semibold tracking-tight transition-colors ${
-            overDark
-              ? "text-white"
-              : "text-[rgb(var(--foreground))]"
-          }`}
+          className="text-[1.55rem] font-semibold tracking-tight text-[rgb(var(--foreground))]"
           style={{ fontFamily: "var(--font-heading)" }}
           aria-label="Jaelyn Cuellar - home"
         >
-          {profile.name}
-          <span className="text-[rgb(var(--accent))]">.</span>
+          J<span className="text-[rgb(var(--accent))]">.</span>
         </Link>
 
-        <div className="hidden md:flex items-center gap-7 text-[0.9rem]">
+        <div
+          className="hidden md:flex items-center gap-7 text-[0.72rem] uppercase tracking-[0.12em]"
+          style={{ fontFamily: "var(--font-mono)" }}
+        >
           {links.map((l) => (
             <a
               key={l.href}
@@ -82,10 +80,10 @@ export default function Navbar({ tone = "light" }: { tone?: "dark" | "light" }) 
           </Link>
           <Link
             href="/cv"
-            className="inline-flex items-center gap-1 px-5 py-2 rounded-full bg-[rgb(var(--accent))] text-white text-sm font-semibold hover:bg-[rgb(var(--accent-hover))] transition-colors"
+            className="inline-flex items-center gap-1 px-5 py-2 rounded-full border border-[rgb(var(--foreground))] text-[rgb(var(--foreground))] text-[0.72rem] uppercase tracking-[0.12em] hover:bg-[rgb(var(--foreground))] hover:text-white transition-colors"
           >
             CV
-            <ArrowUpRight size={15} />
+            <ArrowUpRight size={14} />
           </Link>
         </div>
 

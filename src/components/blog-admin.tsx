@@ -227,7 +227,7 @@ export default function BlogAdmin() {
     <main className="min-h-screen bg-[rgb(var(--background))] text-[rgb(var(--foreground))]">
       <header className="border-b hairline">
         <div className="container flex h-[72px] items-center justify-between">
-          <Link href="/blog" className="text-sm text-[rgb(var(--muted))] hover:text-white">
+          <Link href="/blog" className="text-sm text-[rgb(var(--muted))] hover:text-[rgb(var(--foreground))]">
             <span className="inline-flex items-center gap-2">
               <ArrowLeft size={16} /> Back to blog
             </span>
@@ -235,7 +235,7 @@ export default function BlogAdmin() {
           {userId && (
             <button
               onClick={signOut}
-              className="inline-flex items-center gap-2 text-sm text-[rgb(var(--muted))] hover:text-white"
+              className="inline-flex items-center gap-2 text-sm text-[rgb(var(--muted))] hover:text-[rgb(var(--foreground))]"
             >
               <LogOut size={15} /> Sign out
             </button>
@@ -315,7 +315,7 @@ export default function BlogAdmin() {
                   <button
                     type="button"
                     onClick={startNewPost}
-                    className="text-sm text-[rgb(var(--muted))] hover:text-white"
+                    className="text-sm text-[rgb(var(--muted))] hover:text-[rgb(var(--foreground))]"
                   >
                     New post
                   </button>
@@ -440,7 +440,7 @@ export default function BlogAdmin() {
                           type="button"
                           onClick={() => void deletePost(post)}
                           aria-label={`Delete ${post.title}`}
-                          className="text-[rgb(var(--faint))] hover:text-red-300"
+                          className="text-[rgb(var(--faint))] hover:text-red-600"
                         >
                           <Trash2 size={16} />
                         </button>
@@ -462,7 +462,7 @@ export default function BlogAdmin() {
               <button
                 type="button"
                 onClick={startNewPost}
-                className="mt-4 inline-flex items-center gap-2 text-sm text-[rgb(var(--accent-hover))] hover:text-white"
+                className="mt-4 inline-flex items-center gap-2 text-sm text-[rgb(var(--accent-hover))] hover:text-[rgb(var(--foreground))]"
               >
                 <Plus size={16} /> Start a new article
               </button>
@@ -474,7 +474,7 @@ export default function BlogAdmin() {
           <p
             role={errorMessage ? "alert" : "status"}
             className={`mt-6 text-sm ${
-              errorMessage ? "text-red-300" : "text-[rgb(var(--accent2))]"
+              errorMessage ? "text-red-600" : "text-[rgb(var(--accent2))]"
             }`}
           >
             {errorMessage || message}

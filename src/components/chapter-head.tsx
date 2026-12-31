@@ -39,18 +39,12 @@ export default function ChapterHead({
         }`}
       >
         {centered && (
-          <span
-            aria-hidden
-            className="h-px w-10 bg-gradient-to-r from-transparent to-[rgb(var(--accent)/0.6)]"
-          />
+          <span aria-hidden className="h-px w-10 bg-[rgb(var(--border))]" />
         )}
         <p className="section-label">
           {index} · {label}
         </p>
-        <span
-          aria-hidden
-          className="h-px w-14 bg-gradient-to-r from-[rgb(var(--accent)/0.6)] to-[rgb(var(--accent2)/0.6)]"
-        />
+        <span aria-hidden className="h-px w-8 bg-[rgb(var(--accent))]" />
       </div>
       <h2 className={titleClassName}>{title}</h2>
       {lead ? (

@@ -15,10 +15,10 @@ function Chips({
       {list.map((skill) => (
         <li
           key={skill}
-          className={`inline-flex items-center rounded-full border px-3 py-1.5 text-[0.82rem] font-medium leading-none ${
+          className={`inline-flex items-center rounded-full border px-3 py-1.5 text-[0.82rem] font-normal leading-none ${
             featured
-              ? "border-[rgb(var(--accent)/0.45)] bg-white/[0.07] text-[rgb(var(--foreground))]"
-              : "hairline bg-white/[0.04] text-[rgb(var(--foreground)/0.88)]"
+              ? "border-[rgb(var(--foreground))] bg-white text-[rgb(var(--foreground))]"
+              : "hairline bg-white text-[rgb(var(--muted))]"
           }`}
         >
           {skill}
@@ -46,10 +46,7 @@ export default function Skills() {
         />
 
         {/* featured group - current focus, full-width panel */}
-        <div
-          className="panel-soft p-6 md:p-8 mb-5"
-          style={{ borderColor: "rgb(var(--accent) / 0.38)" }}
-        >
+        <div className="panel-soft p-6 md:p-8 mb-5">
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 mb-5">
             <div>
               <h3 className="section-label">{FEATURED_KEY}</h3>
@@ -71,7 +68,7 @@ export default function Skills() {
           {rest.map(([cat, list]) => (
             <div
               key={cat}
-              className="h-full rounded-[var(--radius-lg)] border hairline bg-white/[0.04] p-6"
+              className="h-full rounded-[var(--radius-md)] border hairline bg-[rgb(var(--surface))] p-6"
             >
               <div className="flex items-baseline justify-between gap-4">
                 <div>

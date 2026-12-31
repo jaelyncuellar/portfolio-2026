@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
 @import "tailwindcss";
 
 /* Fraunces is self-hosted: the build pipeline drops external @import rules,
@@ -21,25 +21,28 @@
 }
 
 :root {
-  /* COLORS — deep ink background, warm cream text, fuchsia + electric teal */
-  --background: 10 13 24;
-  --foreground: 248 244 240;
-  --muted: 178 170 184;
-  --faint: 128 120 140;
-  --border: 47 41 66;
+  /* COLORS — Studio Grid (Dec 30, 2026 redesign): white ground, delicate
+     near-invisible hairlines, thin black, one pink signature accent */
+  --background: 255 255 255;
+  --foreground: 22 22 22;
+  --muted: 92 92 92;
+  --faint: 154 154 154;
+  --border: 237 237 237;
   --accent: 233 63 216;
-  --accent-hover: 241 122 231;
-  --accent-soft: 233 63 216;
-  --accent2: 45 212 191;
-  --surface: 19 23 40;
+  --accent-hover: 190 38 172;
+  --accent-soft: 252 233 250;
+  --accent2: 233 63 216;
+  --surface: 250 248 245;
 
-  /* dark surfaces */
-  --ink: 6 8 17;
-  --ink-soft: 20 24 42;
-  --pine: 24 14 38;
+  /* light surfaces (names kept from the dark theme) */
+  --ink: 255 255 255;
+  --ink-soft: 250 248 245;
+  --pine: 252 233 250;
 
   /* TYPOGRAPHY */
-  --font-heading: "Fraunces", serif;
+  --font-heading: "Space Grotesk", "Outfit", sans-serif;
+  --font-serif: "Fraunces", serif;
+  --font-mono: "IBM Plex Mono", monospace;
   --font-body: "Outfit", sans-serif;
 
   --text-hero: clamp(3.5rem, 8vw, 6.5rem);
@@ -71,8 +74,8 @@
   --transition-fast: 0.18s ease;
   --transition-normal: 0.35s ease;
 
-  --shadow-lift: 0 24px 60px -12px rgba(0, 0, 0, 0.6);
-  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-lift: 0 18px 40px -18px rgba(22, 22, 22, 0.18);
+  --shadow-subtle: 0 1px 2px rgba(22, 22, 22, 0.06);
 }
 
 /* BASE */
@@ -140,11 +143,68 @@ body {
 }
 
 .section-label {
-  font-weight: 700;
-  font-size: 0.76rem;
-  letter-spacing: var(--tracking-wide);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgb(var(--accent-hover));
+  color: rgb(var(--faint));
+}
+
+/* Fraunces voice — editorial serif for work titles and italic accents */
+.font-serif-d {
+  font-family: var(--font-serif);
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(var(--faint));
+}
+
+/* pink highlight swipe behind a word */
+.hl-pink {
+  box-shadow: inset 0 -0.3em 0 rgb(var(--accent-soft));
+}
+
+/* delicate outline buttons — thin black, never filled bulky */
+.btn-delicate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.8rem 1.7rem;
+  border-radius: 999px;
+  border: 1px solid rgb(var(--foreground));
+  color: rgb(var(--foreground));
+  background: transparent;
+  font-weight: 400;
+  font-size: 0.95rem;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+.btn-delicate:hover {
+  background: rgb(var(--foreground));
+  color: #fff;
+}
+.btn-delicate-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.8rem 1.7rem;
+  border-radius: 999px;
+  border: 1px solid rgb(221 221 221);
+  color: rgb(var(--muted));
+  background: transparent;
+  font-weight: 400;
+  font-size: 0.95rem;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+.btn-delicate-ghost:hover {
+  border-color: rgb(var(--foreground));
+  color: rgb(var(--foreground));
 }
 
 .section-label--muted {
@@ -183,48 +243,31 @@ body {
 }
 
 .lead--dark {
-  color: rgb(255 255 255 / 0.65);
+  color: rgb(var(--muted));
 }
 
-/* soft gradient hairline — pair with a centered ✦ in markup */
+/* hairline divider — felt more than seen */
 .divider-wave {
   height: 1px;
   border: 0;
-  background: linear-gradient(
-    to right,
-    transparent,
-    rgb(var(--accent) / 0.45),
-    rgb(var(--accent2) / 0.45),
-    transparent
-  );
+  background: rgb(var(--border));
 }
 
-/* tinted soft panel for grouped facts / quiet callouts */
+/* flat panel for grouped facts / quiet callouts */
 .panel-soft {
-  background: linear-gradient(
-    150deg,
-    rgb(var(--accent) / 0.13),
-    rgb(var(--accent2) / 0.09) 55%,
-    rgb(255 255 255 / 0.04)
-  );
+  background: rgb(var(--surface));
   border: 1px solid rgb(var(--border));
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-md);
 }
 
-/* full-bleed chapter backgrounds — soft alternation, no hard cuts */
+/* chapters sit on the same white ground, separated by hairlines */
 .chapter-tint {
-  background: linear-gradient(
-    to bottom,
-    rgb(var(--background)),
-    rgb(var(--accent) / 0.10) 22%,
-    rgb(var(--accent2) / 0.08) 60%,
-    rgb(var(--background))
-  );
+  background: rgb(var(--background));
 }
 
 .chapter-ink {
-  background: rgb(var(--ink));
-  color: #fff;
+  background: rgb(var(--background));
+  color: rgb(var(--foreground));
 }
 
 .hairline {
@@ -232,55 +275,46 @@ body {
 }
 
 .hairline-light {
-  border-color: rgb(255 255 255 / 0.14);
+  border-color: rgb(var(--border));
 }
 
-/* wavy link underline — eccentric, still readable */
+/* clean link underline — thin pink, straight */
 .u-link {
   text-decoration: underline;
-  text-decoration-style: wavy;
-  text-decoration-color: rgb(var(--accent) / 0.65);
+  text-decoration-color: rgb(var(--accent) / 0.7);
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
   transition: text-decoration-color var(--transition-fast),
     color var(--transition-fast);
 }
 .u-link:hover {
-  text-decoration-color: rgb(var(--accent2));
+  text-decoration-color: rgb(var(--accent));
   color: rgb(var(--accent-hover));
 }
 
-/* dark-panel link underline */
+/* same underline, kept for older markup */
 .u-link-light {
   text-decoration: underline;
-  text-decoration-style: wavy;
-  text-decoration-color: rgb(var(--accent) / 0.8);
+  text-decoration-color: rgb(var(--accent) / 0.7);
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
   transition: text-decoration-color var(--transition-fast);
 }
 .u-link-light:hover {
-  text-decoration-color: rgb(var(--accent2));
-  color: #fff;
+  text-decoration-color: rgb(var(--accent));
+  color: rgb(var(--accent-hover));
 }
 
-/* fine dotted texture for dark panels */
+/* textures retired in the Studio Grid redesign — kept as no-ops */
 .dot-grid {
-  background-image: radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px);
-  background-size: 26px 26px;
+  background-image: none;
 }
 
-/* glitter / star specks — like light on water */
 .glitter {
-  background-image:
-    radial-gradient(rgba(255, 255, 255, 0.9) 1px, transparent 1.4px),
-    radial-gradient(rgba(233, 63, 216, 0.85) 1px, transparent 1.4px),
-    radial-gradient(rgba(45, 212, 191, 0.8) 1px, transparent 1.4px);
-  background-size: 110px 110px, 170px 170px, 140px 140px;
-  background-position: 0 0, 40px 60px, 80px 20px;
+  background-image: none;
 }
 
-/* sticker-style rotated pill */
+/* delicate pill */
 .sticker {
   display: inline-flex;
   align-items: center;
@@ -288,10 +322,11 @@ body {
   padding: 0.42rem 0.85rem;
   border-radius: 999px;
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 0.02em;
-  border: 1.5px solid rgb(255 255 255 / 0.22);
-  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgb(var(--border));
+  background: #fff;
+  color: rgb(var(--foreground));
   white-space: nowrap;
 }
 
@@ -395,18 +430,12 @@ body {
   }
 }
 
-/* distinctive chapter glows — same palette, different placement per section */
-.tint-fuchsia {
-  background: radial-gradient(55% 45% at 10% 0%, rgb(var(--accent) / 0.11), transparent 70%);
-}
-.tint-teal {
-  background: radial-gradient(55% 45% at 90% 0%, rgb(var(--accent2) / 0.10), transparent 70%);
-}
-.tint-plum {
-  background: linear-gradient(to bottom, transparent, rgb(var(--accent) / 0.05) 35%, rgb(var(--accent2) / 0.04) 70%, transparent);
-}
+/* chapter tints retired in the Studio Grid redesign — flat white ground */
+.tint-fuchsia,
+.tint-teal,
+.tint-plum,
 .tint-center {
-  background: radial-gradient(45% 55% at 50% 42%, rgb(var(--accent) / 0.10), transparent 72%);
+  background: transparent;
 }
 
 .blog-content {
