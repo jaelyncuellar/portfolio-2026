@@ -2,9 +2,9 @@
 
 **Live site: [jaelyncuellar.com](https://jaelyncuellar.com)**
 
-Personal portfolio and interactive CV of Jaelyn Cuellar, Software Engineer - Backend & Robotics Perception (Duke CS, AI & ML). The site presents her backend systems, healthcare platforms, booking systems, and robotics perception work as case studies with screenshots and walkthrough videos.
+Personal portfolio and interactive CV of Jaelyn Cuellar, Software Engineer building products end to end (Duke CS '25). The site presents her backend and full stack products, healthcare platforms, booking systems, and websites for local businesses as case studies, with past ML and perception work kept as additional background with screenshots and walkthrough videos.
 
-> From scalable systems to intelligent machines, I build what's next.
+> I build backend and full stack products end to end.
 
 ## What is on the site
 
@@ -20,6 +20,8 @@ Personal portfolio and interactive CV of Jaelyn Cuellar, Software Engineer - Bac
 
 | Project | Case study | Code |
 | --- | --- | --- |
+| Somnia - Dream Image Generator | [jaelyncuellar.com/projects/somnia-dream-generator](https://jaelyncuellar.com/projects/somnia-dream-generator) | [GitHub](https://github.com/jaelyncuellar/somnia-dream-generator) |
+| CRM Account Workspace | [jaelyncuellar.com/projects/crm-account-workspace](https://jaelyncuellar.com/projects/crm-account-workspace) | Private repository, walkthrough demo available on request |
 | Detection + Tracking Pipeline | [jaelyncuellar.com/projects/detection-tracking-pipeline](https://jaelyncuellar.com/projects/detection-tracking-pipeline) | [GitHub](https://github.com/jaelyncuellar/detection-tracking-pipeline) |
 | EKF Sensor Fusion - IMU + GPS | [jaelyncuellar.com/projects/ekf-sensor-fusion](https://jaelyncuellar.com/projects/ekf-sensor-fusion) | [GitHub](https://github.com/jaelyncuellar/ekf-sensor-fusion) |
 | ROS 2 Mini Perception Stack | [jaelyncuellar.com/projects/ros2-perception-stack](https://jaelyncuellar.com/projects/ros2-perception-stack) | [GitHub](https://github.com/jaelyncuellar/ros2-mini-perception-stack) |

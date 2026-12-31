@@ -117,7 +117,7 @@ export default function Hero() {
                 className="sticker absolute -bottom-3 -left-4"
                 style={{ background: "#0b0f1a", color: "#2dd4bf", transform: "rotate(-4deg)" }}
               >
-                ✦ engineering for a greater future
+                ✦ engineering the extraordinary
               </span>
             </div>
           </motion.div>
@@ -140,7 +140,7 @@ export default function Hero() {
           </div>
           <div>
             <p className="text-white/40 text-xs uppercase tracking-[0.18em] mb-1.5">Focus</p>
-            <p className="text-white/90 font-medium">Backend · Robotics perception</p>
+            <p className="text-white/90 font-medium">Backend · Full stack · Web development</p>
           </div>
           <div className="flex items-end gap-5 md:justify-end">
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="text-white/60 hover:text-[rgb(var(--accent))] transition-colors">

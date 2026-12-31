@@ -23,10 +23,10 @@ export const metadata: Metadata = {
   }, 
   title: "Jaelyn Cuellar - Software Engineer",
   description:
-    "Portfolio and interactive CV of Jaelyn Cuellar, Software Engineer - Backend & Robotics Perception. Duke CS (AI & ML) building backend systems, healthcare platforms, booking systems, and robots that see.",
+    "Portfolio and interactive CV of Jaelyn Cuellar, Software Engineer building products end to end. Duke CS '25 building backend and full stack products, and websites for local businesses in Idaho. Open to roles in New York, New Jersey, and remote US.",
   openGraph: { 
     title: "Jaelyn Cuellar - Software Engineer", 
-    description: "Portfolio and interactive CV of Jaelyn Cuellar, Software Engineer - Backend & Robotics Perception.",
+    description: "Portfolio and interactive CV of Jaelyn Cuellar, Software Engineer building products end to end | Duke CS '25.",
     url: "https://jaelyncuellar.com", 
     siteName: "JaelynCuellar", 
     images: [ 

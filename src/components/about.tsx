@@ -5,7 +5,7 @@ import { education } from "@/data/education";
 
 const facts: { label: string; value: string; href?: string }[] = [
   { label: "Location", value: "New York, NY" },
-  { label: "Focus", value: "Backend systems & robotics perception" },
+  { label: "Focus", value: "Backend and full stack products, end to end" },
   {
     label: "Education",
     value: `Duke University - B.S. Computer Science (AI & ML), ${education.period}`,
@@ -23,11 +23,10 @@ export default function About() {
           className="mb-10 max-w-2xl"
           title={
             <>
-              Engineer, end to end 
-              {/* -{" "} */}
-              {/* <span className="italic text-[rgb(var(--accent-hover))]">
-                robots included.
-              </span> */}
+              Engineer, end to end -{" "}
+              <span className="italic text-[rgb(var(--accent-hover))]">
+                products people use.
+              </span>
             </>
           }
         />
@@ -44,7 +43,7 @@ export default function About() {
                   className="w-28 h-28 rounded-full object-cover border-2 border-[rgb(var(--accent)/0.5)] shadow-[0_12px_36px_-10px_rgba(233,63,216,0.45)] rotate-[-2deg]"
                 />
                 <p className="text-[0.8rem] font-semibold tracking-wide text-[rgb(var(--accent2))] whitespace-nowrap">
-                  ✦ I build what's next
+                  ✦ engineering the extraordinary
                 </p>
               </div>
               <p className="text-lg leading-relaxed">{profile.summary}</p>

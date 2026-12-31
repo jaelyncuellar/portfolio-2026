@@ -1,7 +1,7 @@
 import ChapterHead from "./chapter-head";
 import { skillGroups } from "@/data/skills";
 
-const FEATURED_KEY = "Robotics & Perception";
+const FEATURED_KEY = "Backend";
 
 function Chips({
   list,
@@ -59,8 +59,8 @@ export default function Skills() {
               />
             </div>
             {/* <p className="text-sm text-[rgb(var(--muted))]">
-              Current focus - the stack behind my robotics portfolio
-              projects.
+              Current focus - the stack behind my backend and full stack
+              products.
             </p> */}
           </div>
           <Chips list={featured} featured />

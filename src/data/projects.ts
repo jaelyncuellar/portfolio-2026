@@ -27,6 +27,40 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "somnia-dream-generator",
+    title: "Somnia - Dream Image Generator",
+    role: "Generative AI Developer",
+    period: "Fall 2026",
+    category: "personal",
+    description:
+      "Web app that turns a written dream description into generated image and video takes, using fal.ai models through a server side API integration.",
+    bullets: [
+      "Built a web application using third-party API integration and asynchronous job tracking to generate images and videos from user-provided dream descriptions - images with fal-ai/flux/schnell, video with fal-ai/veo3.",
+      "Implemented iterative prompt refinement while preserving previous results and securing API credentials through server-side management - the fal.ai key never reaches the browser.",
+    ],
+    tech: ["JavaScript", "Node.js", "fal.ai", "Generative Model APIs"],
+    github: "https://github.com/jaelyncuellar/somnia-dream-generator",
+    featured: true,
+    onResume: true,
+  },
+  {
+    slug: "crm-account-workspace",
+    title: "CRM Account Workspace",
+    role: "Software Engineer",
+    period: "Dec 2026",
+    category: "professional",
+    description:
+      "A secure account workspace for sales teams - accounts, contacts, opportunities, and a content library in one place, with login and role based access so reps see everything and buyers only see their own account.",
+    bullets: [
+      "Built the workspace end to end in TypeScript and React against a CRM API, covering accounts, contacts grouped by role, opportunities with stage and next steps, and a filterable content library.",
+      "Implemented authentication and role based access, with buyer views scoped to their own account. Delivered as a private repository with a recorded walkthrough demo.",
+    ],
+    tech: ["TypeScript", "React", "REST APIs", "JWT Authentication", "Role Based Access"],
+    github: null,
+    featured: true,
+    onResume: false,
+  },
+  {
     slug: "detection-tracking-pipeline",
     title: "Detection + Tracking Pipeline",
     role: "Perception Engineer",
@@ -201,7 +235,7 @@ export const projects: Project[] = [
     title: "Sun Tanning Salon",
     role: "Web Developer",
     period: "Jun 2026 – Sep 2026",
-    company: "Sun Tanning Salon",
+    company: "Electric Sun Tanning",
     category: "professional",
     images: [
       "/images/salon-booking/home.webp",
@@ -211,12 +245,12 @@ export const projects: Project[] = [
       "/images/salon-booking/mobile.webp",
     ],
     description:
-      "Custom Salon Booking & Analytics platform built for a local Sun Tanning Salon in Caldwell, Idaho. A React/TypeScript web app with online booking (a three-step flow: service, date & time, details), service showcases for UV tanning, spray tanning, and the Glow Package savings program, plus a private admin dashboard with revenue analytics, service-mix charts, and booking management.",
+      "Custom Salon Booking & Analytics platform built for Electric Sun Tanning, a local Caldwell, Idaho tanning salon - a React/TypeScript web app with online booking (a three-step flow: service, date & time, details), service showcases for UV tanning, spray tanning, and the Glow Package savings program, plus a private admin dashboard with revenue analytics, service-mix charts, and booking management.",
     tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Recharts"],
     video: "/images/salon-booking/walkthrough.mp4",
     poster: "/images/salon-booking/home.webp",
     github: "https://github.com/jaelyncuellar/salon-booking-analytics",
-    // site: "https://www.electricsuntanningcaldwell.com",
+    site: "https://www.electricsuntanningcaldwell.com",
     featured: true,
     onResume: false,
   },

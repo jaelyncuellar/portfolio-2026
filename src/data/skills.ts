@@ -19,14 +19,6 @@ export const skillGroupsFullStack: Record<string, string[]> = {
     "ASP.NET Core",
     "Python",
   ],
-  "Robotics & Perception": [
-    "Python",
-    "ROS 2",
-    "Computer Vision / OpenCV",
-    "YOLO / ONNX",
-    "Kalman Filtering / Sensor Fusion",
-    "NumPy",
-  ],
   "Databases": ["PostgreSQL", "Redis", "Supabase", "SQLite", "SQL"],
   "DevOps & Cloud": [
     "AWS",
@@ -44,6 +36,14 @@ export const skillGroupsFullStack: Record<string, string[]> = {
     "Design Patterns",
     "Testing",
   ],
+  "ML & Perception (additional background)": [
+    "Python",
+    "ROS 2",
+    "Computer Vision / OpenCV",
+    "YOLO / ONNX",
+    "Kalman Filtering / Sensor Fusion",
+    "NumPy",
+  ],
 };
 
 /** Skill groups matching the Backend résumé variant (used on the /cv page) */
@@ -57,14 +57,6 @@ export const skillGroupsBackend: Record<string, string[]> = {
     "JWT Authentication",
     "bcrypt",
     "Python",
-  ],
-  "Robotics & Perception": [
-    "Python",
-    "ROS 2",
-    "Computer Vision / OpenCV",
-    "YOLO / ONNX",
-    "Kalman Filtering / Sensor Fusion",
-    "NumPy",
   ],
   "Databases & Caching": [
     "PostgreSQL",
@@ -90,6 +82,14 @@ export const skillGroupsBackend: Record<string, string[]> = {
     "OOP",
     "Design Patterns",
     "Testing",
+  ],
+  "ML & Perception (additional background)": [
+    "Python",
+    "ROS 2",
+    "Computer Vision / OpenCV",
+    "YOLO / ONNX",
+    "Kalman Filtering / Sensor Fusion",
+    "NumPy",
   ],
 };
 

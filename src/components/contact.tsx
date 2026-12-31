@@ -23,7 +23,9 @@ export default function Contact() {
             }
           />
           <p className="lead mx-auto mt-6">
-            Open to software engineering roles, remote, or East Coast. 
+            Open to software engineer, backend, full stack, web developer,
+            and Forward Deployed Engineer roles in New York, New Jersey, or
+            remote US.
           </p>
 
           <div aria-hidden className="mt-10 flex items-center gap-4 max-w-xs mx-auto">

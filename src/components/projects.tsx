@@ -18,10 +18,10 @@ type Filter = "all" | ProjectCategory;
 
 const tabs: { id: Filter; label: string }[] = [
   { id: "all", label: "All work" },
-  { id: "robotics", label: "Robotics" },
   { id: "professional", label: "Professional" },
   // { id: "client", label: "Client" },
   { id: "personal", label: "Personal" },
+  { id: "robotics", label: "Robotics" },
 ];
 
 function matches(p: Project, f: Filter) {
@@ -178,8 +178,8 @@ export default function Projects() {
           </div>
         </div>
         <p className="lead mt-5 mb-10">
-          Robotics, backend systems, and client platforms - selected for
-          range and depth.
+          Backend and full stack products, client websites, and past ML
+          and perception work - selected for range and depth.
         </p>
 
         {visible.length > 0 && (
