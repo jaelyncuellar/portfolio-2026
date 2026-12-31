@@ -13,19 +13,14 @@ export default function Contact() {
             align="center"
             titleClassName="heading-1"
             title={
-              <>
-                Have a role in mind?
-                <br />
-                <span className="font-serif-d italic font-medium text-[rgb(var(--accent-hover))]">
-                  Let&apos;s talk.
-                </span>
-              </>
+              <span className="font-serif-d italic font-medium">
+                Let&apos;s talk.
+              </span>
             }
           />
           <p className="lead mx-auto mt-6">
-            Open to software engineer, backend, full stack, web developer,
-            and Forward Deployed Engineer roles in New York, New Jersey, or
-            remote US.
+            Software engineer in New York, building backend and full stack
+            products end to end. Email is the fastest way to reach me.
           </p>
 
           <div aria-hidden className="mt-10 flex items-center gap-4 max-w-xs mx-auto">

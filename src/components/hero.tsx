@@ -51,12 +51,9 @@ export default function Hero() {
         >
           <span>{profile.name}</span>
           <span className="text-[rgb(var(--accent))]">✦</span>
-          <span>Duke CS &apos;25</span>
+          <span>Software Engineer</span>
           <span className="text-[rgb(var(--accent))]">✦</span>
-          <span className="inline-flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[rgb(var(--accent))]" />
-            Open to roles
-          </span>
+          <span>Duke CS &apos;25</span>
         </motion.p>
 
         <motion.h1
@@ -76,15 +73,14 @@ export default function Hero() {
           className="mt-6 mx-auto max-w-xl text-[1.05rem] font-light leading-relaxed text-[rgb(var(--muted))]"
         >
           From database schema to the parts people actually see. Currently
-          building websites for local businesses in Idaho. Moving to New
-          York, January 2027.
+          building websites for local businesses in Idaho.
         </motion.p>
 
         <motion.p
           variants={item}
           className="mt-6 text-sm text-[rgb(var(--faint))]"
         >
-          Open to New York, New Jersey, and remote US roles
+          New York, NY
         </motion.p>
 
         <motion.div

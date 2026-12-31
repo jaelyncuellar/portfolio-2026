@@ -7,12 +7,12 @@ export const profile = {
   tagline: "I build backend and full stack products end to end.",
   email: "jluvcuellar@gmail.com",
   location: "New York, NY",
-  availability: "Open to New York, New Jersey, and remote US - moving to New York in January 2027",
+  availability: "New York, NY",
   github: "https://github.com/jaelyncuellar",
   linkedin: "https://linkedin.com/in/jaelyncuellar",
   website: "https://jaelyncuellar.com",
   summary:
-    "Software engineer, Duke CS '25. I build backend and full stack products end to end. Currently building websites for local businesses in Idaho. Looking for software engineer, backend, full stack, web developer, or Forward Deployed Engineer roles in New York, New Jersey, or remote US. Moving to New York in January 2027.",
+    "Software engineer, Duke CS '25, based in New York. I build backend and full stack products end to end. Currently building websites for local businesses in Idaho.",
   stats: [
     { value: 3, suffix: "+", label: "Years of engineering experience" },
     { value: 13, suffix: "+", label: "Projects shipped" },
