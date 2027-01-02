@@ -17,11 +17,12 @@ export default function Footer() {
               <span className="text-[rgb(var(--accent))]">.</span>
             </p>
             <p className="mt-3 text-[rgb(var(--muted))] max-w-md">
-              {profile.title}. <br></br> {profile.location}.
+              {profile.title}. 
+              {/* <br></br> {profile.location}. */}
               <br></br>{" "}
               <span className="font-serif-d italic">
                 <span className="text-[rgb(var(--accent))] not-italic">✦</span>{" "}
-                engineering the extraordinary.
+                Stay curious. Build thoughtfully.
               </span>
             </p>
           </div>

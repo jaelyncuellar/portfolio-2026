@@ -9,7 +9,7 @@ export const skillGroupsFullStack: Record<string, string[]> = {
     "CSS3",
     "Framer Motion",
   ],
-  Backend: [
+  "Backend & APIs": [
     "Node.js",
     "Express",
     "RESTful APIs",
@@ -19,7 +19,7 @@ export const skillGroupsFullStack: Record<string, string[]> = {
     "ASP.NET Core",
     "Python",
   ],
-  "Databases": ["PostgreSQL", "Redis", "Supabase", "SQLite", "SQL"],
+  "Data & Storage": ["PostgreSQL", "Redis", "Supabase", "SQLite", "SQL"],
   "DevOps & Cloud": [
     "AWS",
     "CI/CD",
@@ -36,7 +36,7 @@ export const skillGroupsFullStack: Record<string, string[]> = {
     "Design Patterns",
     "Testing",
   ],
-  "ML & Perception (additional background)": [
+  "ML & Perception": [
     "Python",
     "ROS 2",
     "Computer Vision / OpenCV",

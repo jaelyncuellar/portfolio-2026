@@ -4,14 +4,29 @@ import { profile } from "@/data/profile";
 import { education } from "@/data/education";
 
 const facts: { label: string; value: string; href?: string }[] = [
-  { label: "Location", value: "New York, NY" },
-  { label: "Focus", value: "Backend and full stack products, end to end" },
+  { label: "Interests", value: "Creating technical solutions for businesses, AI, emerging technology, robotics, exercise, lifting, nutrition." },
+  { label: "Approach", value: "Curiosity and ask questions, break things during experimentation, & continuous improvement ie working at the speed of light." },
+  { label: "Currently", value: "Building digital solutions for small businesses." },
   {
     label: "Education",
-    value: `Duke University - B.S. Computer Science (AI & ML), ${education.period}`,
+    value: `Duke University - B.S. Computer Science (AI & ML), Minor in Neuroscience, ${education.period}. ${education.honors.join(". ")} `,
   },
-  { label: "Email", value: profile.email, href: `mailto:${profile.email}` },
 ];
+
+// Interests
+// Software architecture, AI & emerging technology
+
+
+// Approach
+// Curiosity, experimentation & continuous improvement
+
+
+// Currently
+// Building digital solutions for small businesses
+
+
+// Recognition
+// QuestBridge Scholar · Hispanic Scholar
 
 export default function About() {
   return (
@@ -23,9 +38,9 @@ export default function About() {
           className="mb-10 max-w-2xl"
           title={
             <>
-              Engineer, end to end -{" "}
+              An engineer by training, <br></br>
               <span className="font-serif-d italic font-medium text-[rgb(var(--accent-hover))]">
-                products people use.
+                a curious mind by nature.
               </span>
             </>
           }
@@ -36,16 +51,16 @@ export default function About() {
             <div className="flex gap-6 items-start">
               <div className="hidden sm:flex flex-col items-center gap-3 shrink-0">
                 <Image
-                  src="/images/jaelyn-portrait.png"
+                  src="/images/jaelyn-portrait-warm.JPG"
                   alt="Portrait of Jaelyn Cuellar"
-                  width={160}
-                  height={160}
-                  className="w-28 h-28 rounded-full object-cover"
+                  width={360}
+                  height={360}
+                  className="w-66 h-66 rounded-full object-cover"
                 />
-                <p className="mono-label whitespace-nowrap">
+                {/* <p className="mono-label whitespace-nowrap">
                   <span className="text-[rgb(var(--accent))]">✦</span>{" "}
                   engineering the extraordinary
-                </p>
+                </p> */}
               </div>
               <p className="text-lg leading-relaxed">{profile.summary}</p>
             </div>
@@ -56,9 +71,9 @@ export default function About() {
               through my perception work: detectors, trackers, and filters are
               only useful if a robot can trust them frame after frame.
             </p> */}
-            <p className="mt-6 text-sm text-[rgb(var(--muted))]">
+            {/* <p className="mt-6 text-sm text-[rgb(var(--muted))]">
               {education.honors.join(" · ")}
-            </p>
+            </p> */}
           </div>
 
           <div className="md:col-span-5">

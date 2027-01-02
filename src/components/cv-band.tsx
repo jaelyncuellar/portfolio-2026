@@ -7,9 +7,9 @@ export default function CvBand() {
       <div className="border-t border-b hairline">
         <div className="container py-16 md:py-20 text-center">
           <p className="section-label mb-4">The short version</p>
-          <h2 className="heading-2 mb-4">Take the CV with you.</h2>
+          <h2 className="heading-2 mb-4">My experience, at a glance.</h2>
           <p className="lead mx-auto mb-9">
-            Print-ready, in Full-Stack and Backend editions.
+Explore my professional background, technical experience, and qualifications in a downloadable cv.
           </p>
           <Link href="/cv" className="btn-delicate">
             Open the interactive CV

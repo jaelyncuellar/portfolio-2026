@@ -19,8 +19,7 @@ export default function Contact() {
             }
           />
           <p className="lead mx-auto mt-6">
-            Software engineer in New York, building backend and full stack
-            products end to end. Email is the fastest way to reach me.
+I'm always happy to connect with curious people, explore new opportunities, and exchange ideas. Whether you have something in mind or simply want to say hello, I'd love to hear from you!
           </p>
 
           <div aria-hidden className="mt-10 flex items-center gap-4 max-w-xs mx-auto">

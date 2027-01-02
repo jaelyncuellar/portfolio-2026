@@ -41,7 +41,7 @@ export default function Hero() {
             width={192}
             height={192}
             priority
-            className="w-24 h-24 rounded-full object-cover object-top mx-auto"
+            className="w-40 h-40 rounded-full object-cover object-top mx-auto"
           />
         </motion.div>
 
@@ -64,16 +64,15 @@ export default function Hero() {
             fontSize: "clamp(2.3rem, 5.4vw, 3.6rem)",
           }}
         >
-          Building products <span className="hl-pink">end to end</span> -
-          backend, full stack, web.
+          Always Curious.<br></br>
+          Always Creating.
         </motion.h1>
 
         <motion.p
           variants={item}
           className="mt-6 mx-auto max-w-xl text-[1.05rem] font-light leading-relaxed text-[rgb(var(--muted))]"
         >
-          From database schema to the parts people actually see. Currently
-          building websites for local businesses in Idaho.
+I build software across the stack, with a curiosity for complex systems and a drive to create technology that inspires.
         </motion.p>
 
         <motion.p
@@ -88,10 +87,10 @@ export default function Hero() {
           className="mt-8 flex flex-wrap items-center justify-center gap-3.5"
         >
           <a href="#projects" className="btn-delicate">
-            See selected work
+            Explore my work
           </a>
           <a href="#contact" className="btn-delicate-ghost">
-            Get in touch
+            Let's connect
           </a>
           <Link
             href="/cv"
@@ -131,7 +130,7 @@ export default function Hero() {
               <p
                 className="font-serif-d text-[1.65rem] leading-none font-medium"
               >
-                {"prefix" in s && s.prefix ? s.prefix : ""}
+                {"prefix" in s && s.prefix ? String(s.prefix) : ""}
                 {s.value.toLocaleString()}
                 {s.suffix}
               </p>

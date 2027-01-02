@@ -1,7 +1,7 @@
 import ChapterHead from "./chapter-head";
 import { skillGroups } from "@/data/skills";
 
-const FEATURED_KEY = "Backend";
+const FEATURED_KEY = "Backend & APIs";
 
 function Chips({
   list,
@@ -40,7 +40,7 @@ export default function Skills() {
         <ChapterHead
           index="02"
           label="Skills"
-          title="Technical stack"
+          title="Technical expertise and tools I use to build products."
           // lead="Production-proven tools, grouped by discipline."
           className="mb-10"
         />
